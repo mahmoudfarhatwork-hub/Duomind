@@ -22,6 +22,8 @@ Registration collects an email address, username, phone number, and real/display
 
 DuoMind may offer app-distraction controls where the operating system supports them and the user explicitly grants the required permission. Android restrictions, battery behavior, OEM differences, and revoked permissions must be handled transparently. The app must never claim it can forcibly block every other app on every device.
 
+See [docs/PROJECT_STUDY.md](docs/PROJECT_STUDY.md) for the researched product, market, technical, privacy, safety, and feasibility study.
+
 ## Repository status
 
 This repository is at the **bootstrap/specification stage**. The initial commit establishes requirements, architecture, privacy rules, development guidance, and automated project-status tracking. It does not claim that matching, chat, or app blocking is already implemented.
