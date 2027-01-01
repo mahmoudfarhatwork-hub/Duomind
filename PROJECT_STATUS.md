@@ -11,13 +11,13 @@
 | Current project version | **0.1.0 (unreleased)** |
 | Latest published release | No published GitHub Release |
 | Release date | — |
-| Last repository push | 2027-01-01T12:34:41Z |
+| Last repository push | 2027-01-01T12:34:43Z |
 | Trigger commit | 7db22966353f |
 | Trigger commit subject | chore: remove unused release PR automation (.github/workflows/release-please.yml) |
 | Open pull requests | 0 |
-| Latest CI result | [Foundation Checks](https://github.com/mahmoudfarhatwork-hub/Duomind/actions/runs/53139148500) — in_progress |
-| Latest CI update | 2027-01-01T12:34:40Z |
-| Snapshot generated (UTC) | 2027-01-01T12:34:45+00:00 |
+| Latest CI result | [Foundation Checks](https://github.com/mahmoudfarhatwork-hub/Duomind/actions/runs/53139148500) — failure |
+| Latest CI update | 2027-01-01T12:34:45Z |
+| Snapshot generated (UTC) | 2027-01-01T12:34:48+00:00 |
 
 ## Open pull requests
 
