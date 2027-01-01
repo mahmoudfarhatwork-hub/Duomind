@@ -8,16 +8,16 @@
 |---|---|
 | Repository | [mahmoudfarhatwork-hub/Duomind](https://github.com/mahmoudfarhatwork-hub/Duomind) |
 | Default branch | main |
-| Latest version tag | **0.1.0 (unreleased)** |
+| Current project version | **0.1.0 (unreleased)** |
 | Latest published release | No published GitHub Release |
 | Release date | — |
-| Last repository push | 2027-01-01T12:30:10Z |
-| Trigger commit | 98dee02c440a |
-| Trigger commit subject | chore(status): refresh automatically generated project status |
+| Last repository push | 2027-01-01T12:30:23Z |
+| Trigger commit | 5d5e59cf05f2 |
+| Trigger commit subject | docs: remove duplicated release instructions |
 | Open pull requests | 0 |
-| Latest CI result | [Foundation Checks](https://github.com/mahmoudfarhatwork-hub/Duomind/actions/runs/53138644129) — in_progress |
-| Latest CI update | 2027-01-01T12:30:15Z |
-| Snapshot generated (UTC) | 2027-01-01T12:30:18+00:00 |
+| Latest CI result | [Release Please](https://github.com/mahmoudfarhatwork-hub/Duomind/actions/runs/53138673585) — pending |
+| Latest CI update | 2027-01-01T12:30:27Z |
+| Snapshot generated (UTC) | 2027-01-01T12:30:28+00:00 |
 
 ## Open pull requests
 
@@ -25,6 +25,7 @@
 
 ## Recent events
 
+- **2027-01-01T12:30:25+00:00** — push / mahmoudfarhatwork-hub: Push to refs/heads/main (1 commit(s))
 - **2027-01-01T12:30:16+00:00** — workflow_run / mahmoudfarhatwork-hub: Workflow Release Please: failure
 - **2027-01-01T12:30:06+00:00** — workflow_run / mahmoudfarhatwork-hub: Workflow Foundation Checks: success
 - **2027-01-01T12:29:55+00:00** — workflow_run / mahmoudfarhatwork-hub: Workflow Foundation Checks: failure
@@ -42,5 +43,5 @@
 - The status updater excludes its own workflow run to avoid self-reporting.
 
 <!-- PROJECT_STATUS_DATA_START -->
-{"events":[{"key":"53138501091:1","at":"2027-01-01T12:28:56+00:00","type":"push","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"5bb1be8258d5","summary":"Push to refs/heads/main (1 commit(s))"},{"key":"53138506451:1","at":"2027-01-01T12:29:07+00:00","type":"push","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"e1939f9140c8","summary":"Push to refs/heads/main (1 commit(s))"},{"key":"53138523915:1","at":"2027-01-01T12:29:15+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"920583f20fe3","summary":"Workflow Foundation Checks: success"},{"key":"53138534000:1","at":"2027-01-01T12:29:23+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"dd08bbadbfe2","summary":"Workflow Release Please: failure"},{"key":"53138568797:1","at":"2027-01-01T12:29:55+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"53f76bc9f3e4","summary":"Workflow Foundation Checks: failure"},{"key":"53138608325:1","at":"2027-01-01T12:30:06+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"38e8e75c3558","summary":"Workflow Foundation Checks: success"},{"key":"53138630711:1","at":"2027-01-01T12:30:16+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"98dee02c440a","summary":"Workflow Release Please: failure"}]}
+{"events":[{"key":"53138501091:1","at":"2027-01-01T12:28:56+00:00","type":"push","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"5bb1be8258d5","summary":"Push to refs/heads/main (1 commit(s))"},{"key":"53138506451:1","at":"2027-01-01T12:29:07+00:00","type":"push","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"e1939f9140c8","summary":"Push to refs/heads/main (1 commit(s))"},{"key":"53138523915:1","at":"2027-01-01T12:29:15+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"920583f20fe3","summary":"Workflow Foundation Checks: success"},{"key":"53138534000:1","at":"2027-01-01T12:29:23+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"dd08bbadbfe2","summary":"Workflow Release Please: failure"},{"key":"53138568797:1","at":"2027-01-01T12:29:55+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"53f76bc9f3e4","summary":"Workflow Foundation Checks: failure"},{"key":"53138608325:1","at":"2027-01-01T12:30:06+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"38e8e75c3558","summary":"Workflow Foundation Checks: success"},{"key":"53138630711:1","at":"2027-01-01T12:30:16+00:00","type":"workflow_run","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"98dee02c440a","summary":"Workflow Release Please: failure"},{"key":"53138643478:1","at":"2027-01-01T12:30:25+00:00","type":"push","actor":"mahmoudfarhatwork-hub","ref":"refs/heads/main","commit":"5d5e59cf05f2","summary":"Push to refs/heads/main (1 commit(s))"}]}
 <!-- PROJECT_STATUS_DATA_END -->
